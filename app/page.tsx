@@ -51,7 +51,7 @@ const features = [
     title: "Спільнота та новини",
     desc: "Безпечний простір для спілкування та стрічка оновлень.",
     icon: <Newspaper className="h-6 w-6" />,
-    color: "green",
+    color: "/",
   },
   {
     title: "Підтримка родин",

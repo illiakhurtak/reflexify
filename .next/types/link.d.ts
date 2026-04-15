@@ -31,8 +31,8 @@ declare namespace __next_route_internal_types__ {
   type StaticRoutes = 
     | `/`
     | `/courses`
-    | `/marketplace`
     | `/job`
+    | `/marketplace`
   type DynamicRoutes<T extends string = string> = never
 
   type RouteImpl<T> = 

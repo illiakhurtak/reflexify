@@ -1,6 +1,4 @@
 {
-  "/courses/page": "app/courses/page.js",
-  "/page": "app/page.js",
-  "/marketplace/page": "app/marketplace/page.js",
-  "/job/page": "app/job/page.js"
+  "/_not-found/page": "app/_not-found/page.js",
+  "/page": "app/page.js"
 }
